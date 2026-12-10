@@ -1,0 +1,13 @@
+<ContentPage x:Class="GettingStartedOtpInput.MainPage"
+             xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:otp="clr-namespace:Syncfusion.Maui.OtpInput;assembly=Syncfusion.Maui.OtpInput">
+
+    <VerticalStackLayout Padding="30" Spacing="20" VerticalOptions="Center">
+        <Label Text="Enter the 4-digit code" HorizontalOptions="Center" />
+        <otp:SfOtpInput x:Name="otpInput"
+                        Length="4"
+                        HorizontalOptions="Center" />
+    </VerticalStackLayout>
+
+</ContentPage>
