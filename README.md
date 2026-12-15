@@ -4,9 +4,8 @@ This sample demonstrates how to configure and display the Syncfusion .NET MAUI O
 
 ## Prerequisites
 
-- .NET 11 SDK with the .NET MAUI workload installed.
+- .NET 10 SDK with the .NET MAUI workload installed.
 - NuGet packages:
-  - `Syncfusion.Maui.Core`
   - `Syncfusion.Maui.OtpInput`
 
 ## Register the Syncfusion Handler
